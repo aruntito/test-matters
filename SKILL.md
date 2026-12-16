@@ -39,7 +39,7 @@ Use test-matters when adding tests, fixing bugs, refactoring, or deciding what a
 
 **Who:** Anyone doing this work with an AI agent, especially when adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -60,22 +60,22 @@ Read it top to bottom. Each box in test matters must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves. A careful run:
 
-1. **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed.
-2. Every bug fix gets the test that would have caught it, failing before the fix.
-3. **Test edges:** empty, maximum, invalid, expired, concurrent, offline.
-4. Mock boundaries, not the thing under test. Over-mocking tests the mock.
-5. Fast tests run always; slow tests get quarantined with a named owner.
-6. A flaky test is a bug in the suite. Fix or delete it, never retry-until-green.
+1. **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed.. Evidence noted before moving on.
+2. Every bug fix gets the test that would have caught it, failing before the fix.. Evidence noted before moving on.
+3. **Test edges:** empty, maximum, invalid, expired, concurrent, offline.. Evidence noted before moving on.
+4. Mock boundaries, not the thing under test. Over-mocking tests the mock.. Evidence noted before moving on.
+5. Fast tests run always; slow tests get quarantined with a named owner.. Evidence noted before moving on.
+6. A flaky test is a bug in the suite. Fix or delete it, never retry-until-green.. Evidence noted before moving on.
 
-The output is the test matters result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the test-matters result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- If deleting the code keeps tests green, the tests were decoration.
-- Name tests by the behaviour they protect.
-- Teach the reflex: protect behaviour, prove the bug test fails first.
+- Ignoring this rule: if deleting the code keeps tests green, the tests were decoration.
+- Ignoring this rule: name tests by the behaviour they protect.
+- Ignoring this rule: teach the reflex: protect behaviour, prove the bug test fails first.
 
 ## Finish checklist
 
@@ -93,13 +93,13 @@ The output is the test matters result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 582 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 581 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for test matters: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -124,9 +124,9 @@ You get at the end: the test matters work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- If deleting the code keeps tests green, the tests were decoration.
-- Name tests by the behaviour they protect.
-- Teach the reflex: protect behaviour, prove the bug test fails first.
+- Rushing past step 1 (**Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed.) because the output already looks finished.
+- Rushing past step 2 (every bug fix gets the test that would have caught it, failing before the fix.) because the output already looks finished.
+- Rushing past step 3 (**Test edges:** empty, maximum, invalid, expired, concurrent, offline.) because the output already looks finished.
 
 ## If it goes wrong
 
