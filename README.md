@@ -1,6 +1,6 @@
 # test-matters
 
-Write tests that catch real failures instead of chasing coverage. Use when adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves. Covers Test behaviour users depend on; every bug fix gets the test that would have caught it, failing before; Test edges; mock boundaries, not the thing under test. Over-mocking tests the mock. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+Write tests that catch real failures instead of chasing coverage. Use when adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves. Covers Test behaviour users depend on; every bug fix gets the test that would have caught it, failing before; Test edges; mock boundaries, not the thing under test. Over-mocking tests the mock. For anyone doing test matters with an AI agent who wants it right first time.
 
 Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
@@ -68,12 +68,12 @@ Read it top to bottom. Each box in test matters must leave evidence the next box
 
 Scenario: you are adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves. A careful run:
 
-1. **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed.. Evidence noted before moving on.
-2. Every bug fix gets the test that would have caught it, failing before the fix.. Evidence noted before moving on.
-3. **Test edges:** empty, maximum, invalid, expired, concurrent, offline.. Evidence noted before moving on.
-4. Mock boundaries, not the thing under test. Over-mocking tests the mock.. Evidence noted before moving on.
-5. Fast tests run always; slow tests get quarantined with a named owner.. Evidence noted before moving on.
-6. A flaky test is a bug in the suite. Fix or delete it, never retry-until-green.. Evidence noted before moving on.
+1. **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed..
+2. Every bug fix gets the test that would have caught it, failing before the fix..
+3. **Test edges:** empty, maximum, invalid, expired, concurrent, offline..
+4. Mock boundaries, not the thing under test. Over-mocking tests the mock..
+5. Fast tests run always; slow tests get quarantined with a named owner..
+6. A flaky test is a bug in the suite. Fix or delete it, never retry-until-green..
 
 The output is the test-matters result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -85,12 +85,12 @@ The output is the test-matters result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Test behaviour users depend on
-- [ ] Every bug fix gets the test that would hav
-- [ ] Test edges
-- [ ] Mock boundaries not the thing under test O
-- [ ] Fast tests run always
-- [ ] A flaky test is a bug in the suite Fix or
+- [ ] **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed
+- [ ] Every bug fix gets the test that would have caught it, failing before the fix
+- [ ] **Test edges:** empty, maximum, invalid, expired, concurrent, offline
+- [ ] Mock boundaries, not the thing under test. Over-mocking tests the mock
+- [ ] Fast tests run always; slow tests get quarantined with a named owner
+- [ ] A flaky test is a bug in the suite. Fix or delete it, never retry-until-green
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -105,7 +105,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 9. Description length: 581 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 447 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for test matters: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -156,8 +156,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After test-matters: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Test behaviour users depend on:** money paths, auth, data loss, the bug you just fixed skipped, output looks finished, mistakes surface late.
+After test-matters: a flaky test is a bug in the suite. Fix or delete it, never retry-until-green is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 
