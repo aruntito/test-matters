@@ -4,7 +4,7 @@ description: "Write tests that catch real failures instead of chasing coverage. 
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.5.0"
 ---
 
 # Test What Matters
@@ -25,6 +25,10 @@ A test that cannot fail proves nothing. Coverage numbers are not confidence.
 - If deleting the code keeps tests green, the tests were decoration.
 - Name tests by the behaviour they protect.
 - Teach the reflex: protect behaviour, prove the bug test fails first.
+
+## Craft reflex
+
+Test behaviour that matters: happy path, edge, failure and regression. A green suite that misses the real risk is decoration.
 
 ## When to use this
 
