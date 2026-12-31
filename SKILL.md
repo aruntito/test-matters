@@ -47,11 +47,11 @@ Use test-matters when adding tests, fixing bugs, refactoring, or deciding what a
 
 **When:** Use it when adding tests, fixing bugs, refactoring, or deciding what an AI-generated test suite actually proves. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
-**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+**Where:** Tests earn their keep in CI on the paths users depend on, money, auth and data loss first, and in the regression test that fails before a bug fix and passes after it. The flaky-test quarantine list, with owners, shows whether the suite can still be trusted.
 
 **Why yes:** Because if deleting the code keeps tests green, the tests were decoration, and this method is built to catch exactly that before it reaches a user, customer or teammate.
 
-**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+**Why not:** A throwaway script or a spike you will delete can skip a suite. Skipping the failing-first regression test on a real bug, or mocking the very thing under test, gives a green suite that proves nothing when the bug returns.
 
 ## Diagram
 
